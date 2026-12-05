@@ -48,3 +48,10 @@
 /* batch60: PC・タブレット幅でヒーローのボタンが切れる問題と、What's Newの配置を修正 */
 @media (min-width:521px) and (max-width:1240px){.hero-scene{min-height:600px}}
 .whats-new .wrap{flex-direction:column;align-items:flex-start;gap:8px;}
+
+/* 記事シェアボタン */
+.share{margin:36px 0 4px;padding-top:18px;border-top:1px solid var(--line)}
+.share .share-label{font-family:var(--font-data);font-size:11px;letter-spacing:.06em;color:var(--steel);margin:0 0 10px}
+.share .share-row{display:flex;flex-wrap:wrap;gap:8px}
+.share a,.share button{display:inline-block;border:1px solid var(--line);background:#fffdf6;color:var(--pine-2);border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:700;text-decoration:none;cursor:pointer;font-family:inherit;line-height:1.4}
+.share a:hover,.share button:hover{border-color:var(--signage);color:var(--signage)}
